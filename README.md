@@ -107,5 +107,5 @@ JWT_SECRET=verysecretkeyforjwtwhichshouldbeatleast32bytes!
 ## ✨ Author
 **Jagannath Reddy P**  
 💼 Java Backend Developer | 2 Years Experience  
-📧 [your-email@example.com]  
-🔗 [LinkedIn](https://linkedin.com/in/jagannathreddy) • [GitHub](https://github.com/jagannathreddy)
+📧 [reddyjaganath2899@example.com]  
+🔗 [LinkedIn](https://www.linkedin.com/in/jagannath-reddy-p-8625861a0/) • [GitHub](https://github.com/Jagannath28)
